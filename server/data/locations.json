@@ -1,0 +1,124 @@
+{
+  "cities": [
+    {
+      "id": 1,
+      "name": "Mumbai",
+      "lat": 19.0760,
+      "lng": 72.8777,
+      "state": "Maharashtra",
+      "population": 20410000
+    },
+    {
+      "id": 2,
+      "name": "Delhi",
+      "lat": 28.7041,
+      "lng": 77.1025,
+      "state": "Delhi",
+      "population": 16787941
+    },
+    {
+      "id": 3,
+      "name": "Bangalore",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "state": "Karnataka",
+      "population": 8443675
+    },
+    {
+      "id": 4,
+      "name": "Hyderabad",
+      "lat": 17.3850,
+      "lng": 78.4867,
+      "state": "Telangana",
+      "population": 6993262
+    },
+    {
+      "id": 5,
+      "name": "Ahmedabad",
+      "lat": 23.0225,
+      "lng": 72.5714,
+      "state": "Gujarat",
+      "population": 5570585
+    },
+    {
+      "id": 6,
+      "name": "Chennai",
+      "lat": 13.0827,
+      "lng": 80.2707,
+      "state": "Tamil Nadu",
+      "population": 4646732
+    },
+    {
+      "id": 7,
+      "name": "Kolkata",
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "state": "West Bengal",
+      "population": 4486679
+    },
+    {
+      "id": 8,
+      "name": "Pune",
+      "lat": 18.5204,
+      "lng": 73.8567,
+      "state": "Maharashtra",
+      "population": 3124458
+    },
+    {
+      "id": 9,
+      "name": "Jaipur",
+      "lat": 26.9124,
+      "lng": 75.7873,
+      "state": "Rajasthan",
+      "population": 3046163
+    },
+    {
+      "id": 10,
+      "name": "Lucknow",
+      "lat": 26.8467,
+      "lng": 80.9462,
+      "state": "Uttar Pradesh",
+      "population": 2817105
+    },
+    {
+      "id": 11,
+      "name": "Nagpur",
+      "lat": 21.1458,
+      "lng": 79.0882,
+      "state": "Maharashtra",
+      "population": 2405665
+    },
+    {
+      "id": 12,
+      "name": "Indore",
+      "lat": 22.7196,
+      "lng": 75.8577,
+      "state": "Madhya Pradesh",
+      "population": 1964086
+    },
+    {
+      "id": 13,
+      "name": "Bhopal",
+      "lat": 23.2599,
+      "lng": 77.4126,
+      "state": "Madhya Pradesh",
+      "population": 1798218
+    },
+    {
+      "id": 14,
+      "name": "Surat",
+      "lat": 21.1702,
+      "lng": 72.8311,
+      "state": "Gujarat",
+      "population": 4466000
+    },
+    {
+      "id": 15,
+      "name": "Patna",
+      "lat": 25.5941,
+      "lng": 85.1376,
+      "state": "Bihar",
+      "population": 1684222
+    }
+  ]
+}
